@@ -1,0 +1,50 @@
+====================================================================================================
+COMPREHENSIVE MODEL COMPARISON REPORT
+Pediatric Appendicitis Prediction System (Regensburg Cohort)
+====================================================================================================
+Generated on: 2026-11-26 18:52:32
+
+EXECUTIVE SUMMARY:
+--------------------------------------------------
+Best Overall Model: Gradient Boosting
+Best Accuracy: 0.9038
+
+MODEL METRICS BREAKDOWN:
+--------------------------------------------------
+Decision Tree:
+  Accuracy: 0.8910
+  Precision: 0.9043
+  Sensitivity: 0.9140
+  Specificity: 0.8571
+  F1 Score: 0.9091
+  PPV: 0.9043
+  NPV: 0.8710
+
+Gradient Boosting:
+  Accuracy: 0.9038
+  Precision: 0.8980
+  Sensitivity: 0.9462
+  Specificity: 0.8413
+  F1 Score: 0.9215
+  PPV: 0.8980
+  NPV: 0.9138
+
+XGBoost:
+  Accuracy: 0.8974
+  Precision: 0.8889
+  Sensitivity: 0.9462
+  Specificity: 0.8254
+  F1 Score: 0.9167
+  PPV: 0.8889
+  NPV: 0.9123
+
+Transformer:
+  Accuracy: 0.8910
+  Precision: 0.9634
+  Sensitivity: 0.8495
+  Specificity: 0.9524
+  F1 Score: 0.9029
+  PPV: 0.9634
+  NPV: 0.8108
+
+====================================================================================================
