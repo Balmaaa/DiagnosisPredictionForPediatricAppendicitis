@@ -184,7 +184,7 @@ class GradientBoostingModel:
     # ============================================================
 
     def save_model(self):
-        save_path = Path(__file__).resolve().parents[1] / "09_GUI Application" / "saved_models"
+        save_path = Path(__file__).resolve().parents[1] / "08_GUI Application" / "saved_models"
         save_path.mkdir(parents=True, exist_ok=True)
         file_path = save_path / "GradientBoosting.pkl"
         model_data = {"model": self.model, "feature_names": self.feature_names}

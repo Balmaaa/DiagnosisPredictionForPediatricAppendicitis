@@ -50,7 +50,7 @@ class ModelComparison:
         self.comparison_df = pd.DataFrame(comparison_rows)
         print("[OK] Model evaluation metrics successfully computed.")
     
-    def print_comparison_table(self):        
+    def print_comparison_table(self):
         if self.comparison_df is None or self.comparison_df.empty:
             self.load_model_results()
         
@@ -73,11 +73,11 @@ class ModelComparison:
         print(f"  Sensitivity: {best_sensitivity['Model']} ({best_sensitivity['Sensitivity']:.4f})")
         print(f"  Specificity: {best_specificity['Model']} ({best_specificity['Specificity']:.4f})")
     
-    def plot_model_comparison(self, save_path=None):        
+    def plot_model_comparison(self, save_path=None):
         if self.comparison_df is None or self.comparison_df.empty:
             self.load_model_results()
             
-        fig, axes = plt.subplots(2, 3, figsize=(18, 12))
+        fig, axes = plt.subplots(3, 2, figsize=(14, 15))
         fig.suptitle('Model Performance Comparison - Regensburg Cohort', fontsize=16, fontweight='bold')
         
         metrics = ['Accuracy', 'Precision', 'Sensitivity', 'Specificity', 'F1 Score']
@@ -102,18 +102,18 @@ class ModelComparison:
                     f'{height:.3f}',
                     ha='center', 
                     va='bottom',
-                    fontsize=9
+                    fontsize=10
                 )
             
-            ax.set_title(f'{metric} Comparison', fontweight='bold')
-            ax.set_ylabel(metric)
+            ax.set_title(f'{metric} Comparison', fontsize=12, fontweight='bold')
+            ax.set_ylabel(metric, fontsize=10)
             ax.set_xticks(x_pos)
-            ax.set_xticklabels(self.comparison_df['Model'], rotation=25, ha='right')
+            ax.set_xticklabels(self.comparison_df['Model'], rotation=15, ha='right', fontsize=10)
             ax.set_ylim(0, 1.1)
             ax.grid(True, alpha=0.3)
-        
+
         axes.flatten()[5].set_visible(False)
-        plt.tight_layout()
+        plt.tight_layout(rect=[0, 0.03, 1, 0.97])
         
         if save_path:
             plt.savefig(save_path, dpi=300, bbox_inches='tight')
@@ -123,7 +123,7 @@ class ModelComparison:
         
         plt.close()
     
-    def generate_summary_report(self, save_path=None):        
+    def generate_summary_report(self, save_path=None):
         if self.comparison_df is None or self.comparison_df.empty:
             self.load_model_results()
             

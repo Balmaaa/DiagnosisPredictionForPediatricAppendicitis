@@ -38,7 +38,7 @@ class TransformerFeatureImportanceAnalyzer:
         print(f"Using device: {self.device}")
         
         self.preprocess_dir = Path(__file__).resolve().parents[1] / "03_Preprocessing Pipeline"
-        self.gui_dir = Path(__file__).resolve().parents[1] / "09_GUI Application" / "saved_models"
+        self.gui_dir = Path(__file__).resolve().parents[1] / "08_GUI Application" / "saved_models"
         
         self.pipeline = None
         self.model = None

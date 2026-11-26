@@ -2,7 +2,7 @@
 COMPREHENSIVE MODEL COMPARISON REPORT
 Pediatric Appendicitis Prediction System (Regensburg Cohort)
 ====================================================================================================
-Generated on: 2026-10-26 11:23:48
+Generated on: 2026-10-26 11:34:41
 
 EXECUTIVE SUMMARY:
 --------------------------------------------------
