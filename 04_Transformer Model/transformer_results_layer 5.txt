@@ -1,0 +1,133 @@
+================================================================================
+ADVANCED TRANSFORMER MODEL FOR PEDIATRIC APPENDICITIS PREDICTION
+================================================================================
+Using device: cpu
+Numerical features (including missing indicators): 69
+Categorical features: 32
+Class distribution - No Appendicitis: 203, Appendicitis: 296
+pos_weight for BCEWithLogitsLoss: 0.6858
+Total parameters: 1,042,049
+[BCEWithLogitsLoss] pos_weight=0.6858
+
+Training advanced transformer model...
+  [DEBUG] Logits - min:0.3096 max:0.4753 mean:0.3754 std:0.0384
+  [DEBUG] Probs  - min:0.5768 max:0.6166 mean:0.5927 std:0.0093
+Epoch 1/100:
+  Train Loss: 0.5859, Train Acc: 50.50%
+  Val Loss: 0.5684, Val Acc: 59.20%
+  [BEST MODEL] Validation loss improved to 0.5684
+Epoch 2/100:
+  Train Loss: 0.5930, Train Acc: 51.70%
+  Val Loss: 0.5748, Val Acc: 59.20%
+Epoch 3/100:
+  Train Loss: 0.5152, Train Acc: 65.13%
+  Val Loss: 0.3790, Val Acc: 76.80%
+  [BEST MODEL] Validation loss improved to 0.3790
+Epoch 4/100:
+  Train Loss: 0.3140, Train Acc: 83.77%
+  Val Loss: 0.2382, Val Acc: 90.40%
+  [BEST MODEL] Validation loss improved to 0.2382
+Epoch 5/100:
+  Train Loss: 0.2440, Train Acc: 88.38%
+  Val Loss: 0.2846, Val Acc: 92.00%
+Epoch 6/100:
+  Train Loss: 0.2189, Train Acc: 91.78%
+  Val Loss: 0.1394, Val Acc: 92.80%
+  [BEST MODEL] Validation loss improved to 0.1394
+Epoch 7/100:
+  Train Loss: 0.2010, Train Acc: 91.98%
+  Val Loss: 0.1440, Val Acc: 93.60%
+Epoch 8/100:
+  Train Loss: 0.1730, Train Acc: 93.39%
+  Val Loss: 0.1481, Val Acc: 95.20%
+Epoch 9/100:
+  Train Loss: 0.1755, Train Acc: 93.79%
+  Val Loss: 0.1564, Val Acc: 92.80%
+Epoch 10/100:
+  Train Loss: 0.1347, Train Acc: 94.19%
+  Val Loss: 0.1561, Val Acc: 96.00%
+  [DEBUG] Logits - min:-4.5061 max:5.7893 mean:1.4141 std:4.1854
+  [DEBUG] Probs  - min:0.0109 max:0.9969 mean:0.6138 std:0.4605
+Epoch 11/100:
+  Train Loss: 0.1665, Train Acc: 93.79%
+  Val Loss: 0.1316, Val Acc: 96.00%
+  [BEST MODEL] Validation loss improved to 0.1316
+Epoch 12/100:
+  Train Loss: 0.1197, Train Acc: 95.19%
+  Val Loss: 0.1459, Val Acc: 95.20%
+Epoch 13/100:
+  Train Loss: 0.1196, Train Acc: 94.99%
+  Val Loss: 0.2291, Val Acc: 94.40%
+Epoch 14/100:
+  Train Loss: 0.1176, Train Acc: 94.99%
+  Val Loss: 0.3211, Val Acc: 93.60%
+Epoch 15/100:
+  Train Loss: 0.1330, Train Acc: 94.79%
+  Val Loss: 0.1547, Val Acc: 95.20%
+Epoch 16/100:
+  Train Loss: 0.0938, Train Acc: 96.39%
+  Val Loss: 0.2767, Val Acc: 91.20%
+Epoch 17/100:
+  Train Loss: 0.1238, Train Acc: 94.99%
+  Val Loss: 0.1582, Val Acc: 93.60%
+Epoch 18/100:
+  Train Loss: 0.0964, Train Acc: 95.99%
+  Val Loss: 0.2107, Val Acc: 92.00%
+Epoch 19/100:
+  Train Loss: 0.0869, Train Acc: 97.39%
+  Val Loss: 0.2570, Val Acc: 92.80%
+Epoch 20/100:
+  Train Loss: 0.0928, Train Acc: 96.59%
+  Val Loss: 0.1915, Val Acc: 93.60%
+  [DEBUG] Logits - min:-5.5787 max:7.5960 mean:1.5911 std:5.8046
+  [DEBUG] Probs  - min:0.0038 max:0.9995 mean:0.5668 std:0.4761
+Epoch 21/100:
+  Train Loss: 0.0698, Train Acc: 96.79%
+  Val Loss: 0.2172, Val Acc: 93.60%
+Epoch 22/100:
+  Train Loss: 0.0958, Train Acc: 96.79%
+  Val Loss: 0.2261, Val Acc: 93.60%
+Epoch 23/100:
+  Train Loss: 0.1086, Train Acc: 95.99%
+  Val Loss: 0.2272, Val Acc: 92.00%
+Epoch 24/100:
+  Train Loss: 0.0634, Train Acc: 97.19%
+  Val Loss: 0.2420, Val Acc: 93.60%
+Epoch 25/100:
+  Train Loss: 0.0511, Train Acc: 98.60%
+  Val Loss: 0.2992, Val Acc: 93.60%
+Epoch 26/100:
+  Train Loss: 0.0511, Train Acc: 98.00%
+  Val Loss: 0.3123, Val Acc: 93.60%
+Early stopping at epoch 26
+
+[BEST CHECKPOINT RESTORED]
+C:\Users\balma\Desktop\UP\Diagnosis Prediction Model for Pediatric Appendicitis using Artificial Intelligence Transformer Model\04_Transformer Model\best_advanced_transformer_model.pth
+
+[CALIBRATION] Running temperature scaling...
+[CALIBRATION] Temperature scaled: 1.0574
+
+[FINAL EVALUATION]
+  [DEBUG] Logits - min:-4.4877 max:5.8054 mean:1.5503 std:4.0091
+  [DEBUG] Probs  - min:0.0141 max:0.9959 mean:0.6361 std:0.4455
+
+================================================================================
+FINAL RESULTS
+================================================================================
+Test Accuracy: 88.46%
+Test Loss: 0.2844
+
+Medical Metrics:
+  Accuracy: 0.8846
+  Precision: 0.8788
+  Sensitivity (Recall): 0.9355
+  Specificity: 0.8095
+  PPV: 0.8788
+  NPV: 0.8947
+
+Confusion Matrix:
+  True Positives: 87
+  True Negatives: 51
+  False Positives: 12
+  False Negatives: 6
+GUI checkpoint saved to: C:\Users\balma\Desktop\UP\Diagnosis Prediction Model for Pediatric Appendicitis using Artificial Intelligence Transformer Model\08_GUI Application\saved_models\Transformer.pt

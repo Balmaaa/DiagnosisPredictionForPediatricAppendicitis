@@ -1,0 +1,8 @@
+[OK] ML preprocessing loaded
+[OK] Transformer preprocessing loaded
+[OK] Loaded Decision Tree
+[OK] Loaded Gradient Boosting
+[OK] Loaded XGBoost
+[OK] Loaded Transformer
+[INFO] Loaded 4 model(s).
+[OK] Transformer pipeline verified and synchronized.

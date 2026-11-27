@@ -127,4 +127,4 @@ Confusion Matrix:
   True Negatives: 53
   False Positives: 10
   False Negatives: 7
-GUI checkpoint saved to: C:\Users\balma\Desktop\UP\Diagnosis Prediction Model for Pediatric Appendicitis using Artificial Intelligence Transformer Model\09_GUI Application\saved_models\Transformer.pt
+GUI checkpoint saved to: C:\Users\balma\Desktop\UP\Diagnosis Prediction Model for Pediatric Appendicitis using Artificial Intelligence Transformer Model\08_GUI Application\saved_models\Transformer.pt
